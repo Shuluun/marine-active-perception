@@ -1,0 +1,1 @@
+For the secondary CoReFish comparison, keep the 15 earlier Caribbean videos and every archived starting offset. Compare one report per 36 phase offsets per clip on each of motion_top and refined separately. The 10 main and 5 other clips were already examined. Include offsets with no output and do not add across methods. No claim that overlapping temporal samples are independent.

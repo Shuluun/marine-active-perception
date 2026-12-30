@@ -1,0 +1,8 @@
+clip,reference_id,candidate,predicted_name,views,diversity_rank,legacy_rank,conf_rank,selected
+1010,5003,9,acco_blue_tang,3,4,16,8,1
+1011,4055,2,acco_blue_tang,3,1,1,1,1
+1005,1,36,epinephelus_morio,6,105,25,138,0
+1005,1,141,epinephelus_morio,2,4,61,101,1
+1007,66,133,rhomboplites_aurorubens,2,26,153,142,1
+1007,177,157,rhomboplites_aurorubens,2,11,146,121,1
+1008,121,138,rhomboplites_aurorubens,6,92,66,143,0

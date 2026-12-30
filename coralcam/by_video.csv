@@ -1,0 +1,13 @@
+video,train,val,test,grouped
+GX017068,6,1,3,train
+GX017042,14,2,9,train
+GX017074,16,2,7,train
+GX017072,6,1,3,train
+GX017066,11,2,3,train
+GX017051,12,3,6,train
+GX017073,6,1,3,train
+GX017085,10,2,5,val
+GX017050,11,1,6,val
+GX017052,14,2,6,test
+GX017065,7,1,6,test
+GX017045,16,3,6,test

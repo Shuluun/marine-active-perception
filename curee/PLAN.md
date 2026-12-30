@@ -1,0 +1,5 @@
+# Analysis decisions
+Local plan based on the published source and figure scripts, before opening fish_census.csv. This is not a preregistration.
+- Use the Joel's Shoal JS_grid_survey record with the reported -85 degree rotation and lower rotated image bounds as the primary grid origin. Retain all records with valid position and time and simultaneous counts at every supplied confidence setting of the same detector. Use each record once, with identical exposure in all maps.
+- Use a square grid of width 2 m and at least 5 records per eligible cell. Score by mean detection count per record. Compare the lowest and highest confidence settings. Select the top ceiling(10% of eligible cells) with equal fractional shares at cutoff ties.
+- Report totals, shared top area, weighted Jaccard and hotspot area centroid shift. Repeat for adjacent thresholds and source-figure reference setting conf025 if present. Explore widths 1, 2 and 4 m, four half-cell origin shifts and 1, 5 or 10 records minimum. No interpretation as ground truth, actual abundance or causal effect.

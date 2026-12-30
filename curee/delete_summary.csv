@@ -1,0 +1,13 @@
+condition,sec,blocks,min_eligible,max_eligible,all_cells,both_leaders,all_original_top7,first_different,original_first_both,original_swapped_pair,top7_agree,original_top7_both,original_order7_both
+all,30,56,62,63,45,55,53,52,52,52,55,51,43
+all,60,28,60,63,12,27,24,25,25,25,27,22,18
+all,120,14,58,63,2,13,11,11,11,11,13,10,6
+both_leaders,30,55,62,63,45,55,53,52,52,52,54,51,43
+both_leaders,60,27,61,63,12,27,24,25,25,25,26,22,18
+both_leaders,120,13,58,63,2,13,11,11,11,11,12,10,6
+all_original_top7,30,53,62,63,45,53,53,50,50,50,52,51,43
+all_original_top7,60,24,61,63,12,24,24,22,22,22,23,22,18
+all_original_top7,120,11,58,63,2,11,11,9,9,9,10,10,6
+all_cells,30,45,63,63,45,45,45,42,42,42,45,44,36
+all_cells,60,12,63,63,12,12,12,10,10,10,12,11,8
+all_cells,120,2,63,63,2,2,2,1,1,1,2,2,1
